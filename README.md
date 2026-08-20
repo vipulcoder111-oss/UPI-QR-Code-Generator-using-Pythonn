@@ -9,4 +9,11 @@ Python-based UPI QR Code Generator that creates QR codes for digital payments us
 - 🔹 Supports UPI payment links
 - 🔹 Saves the generated QR code as an image
 <br>
+## 🛠️ Technologies Used
+
+- Python
+- QRCode Library
+
+- <br>
+
 Author - Vipul Choudhary
